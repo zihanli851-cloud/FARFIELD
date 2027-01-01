@@ -2,11 +2,19 @@
 
 一艘失联了十八年的飞船，在交班前发来了消息。你从开普勒基准站出发，穿过月白的云层，在落霞湾着陆。走出舱门，第一座信标就在冰湖边。
 
-**Windows 64 位 · Unreal Engine 5.9 · 简体中文 · 键盘和鼠标**
-
-[首飞指南](guide.md)
+**[下载 Windows 试玩版](https://github.com/zihanli851-cloud/FARFIELD/releases/tag/v1.1.0)**　·　[首飞指南](guide.md)　·　[实机画面](#实机画面)　·　[离线图文手册](https://github.com/zihanli851-cloud/FARFIELD/releases/download/v1.1.0/FARFIELD-Guide.zip)
 
 ![远星航记 · 失联航线的标题界面](screens/title.jpg)
+
+**Windows 64 位 · Unreal Engine 5.9 · 简体中文 · 键盘和鼠标**
+
+## 下载与启动
+
+1. 下载 [FARFIELD-Win64.zip](https://github.com/zihanli851-cloud/FARFIELD/releases/download/v1.1.0/FARFIELD-Win64.zip) 和 [FARFIELD-Data.zip](https://github.com/zihanli851-cloud/FARFIELD/releases/download/v1.1.0/FARFIELD-Data.zip)。两份都需要，建议预留 8 GB 空间。
+2. 新建一个文件夹，例如 `D:\FARFIELD`。分别将两个 ZIP 解压到这个文件夹，让两个同名的 `FARFIELD_Sundown` 目录合并。选择 Windows 的「全部解压缩」时，两次都指定同一个目标路径。
+3. 双击 **直接试玩.cmd** 打开标题页。也可以运行 `FARFIELD_Sundown\FARFIELD.exe`。无需安装虚幻引擎。
+
+如果提示找不到游戏数据，请确认 `FARFIELD_Sundown\FARFIELD\Content\Paks` 内同时有 `FARFIELD-Windows.ucas` 和 `FARFIELD-Windows_s1.ucas`。GitHub 自动提供的 Source code 压缩包只有网页说明和图片。
 
 ## 选一趟航程
 
@@ -20,13 +28,13 @@
 
 ## 实机画面
 
-![驾驶舱 · 落霞湾巡飞](screens/cockpit.jpg)
-
-| 星图 · 选择月白 | 预报 · 太阳高度角 |
+| 环汐星系 · 航行目的地 | 月白 · 高轨进场 |
 | :---: | :---: |
-| ![月白](screens/system.jpg) | ![预报](screens/forecast.jpg) |
+| ![月白在星图中的位置](screens/system.jpg) | ![飞船进入月白近轨](screens/cover.jpg) |
+| **驾驶舱 · 低空巡飞** | **落霞湾 · 着陆引导** |
+| ![座舱和操纵杆](screens/cockpit.jpg) | ![对准停机坪](screens/land.jpg) |
 
-![月白 · 落霞湾](screens/dusk.jpg)
+![月白冰湖与远山](screens/dusk.jpg)
 
 ## 关于这片星空
 
